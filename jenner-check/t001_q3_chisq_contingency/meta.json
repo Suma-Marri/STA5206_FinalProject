@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_q3_chisq_contingency",
+  "source_file": "STA5703_Final (1).sas",
+  "source_blob_sha": "9a24a3aa7d29355e37be35842defbceac607d6d5",
+  "source_commit": "ab2b86ca5762ea58460af0ddbefc5c902d936364",
+  "notes": "Question 3 section of the script (formats, 2x3 table, PROC FREQ chisq with WEIGHT Count) run as written; no edits"
+}
