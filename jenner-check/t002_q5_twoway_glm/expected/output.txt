@@ -1,0 +1,102 @@
+                                                       Question 5
+
+                                       Obs    Executive    Method      Confidence
+
+                                         1        1        Utility         1.3
+                                         2        1        Worry           4.8
+                                         3        1        Comparis        9.2
+                                         4        2        Utility         2.5
+                                         5        2        Worry           6.9
+                                         6        2        Comparis       14.4
+                                         7        3        Utility         7.2
+                                         8        3        Worry           9.1
+                                         9        3        Comparis       16.5
+                                        10        4        Utility         6.8
+                                        11        4        Worry          13.2
+                                        12        4        Comparis       17.6
+                                        13        5        Utility        12.6
+                                        14        5        Worry          13.6
+                                        15        5        Comparis       15.5
+
+
+                                                       Question 5
+
+                                                   The GLM Procedure
+                                                Class Level Information          
+
+                                      Class        Levels  Values                
+                                      ---------  --------  ----------------------
+                                      Executive         5  1 2 3 4 5             
+                                      Method            3  Comparis Utility Worry
+
+                                         Number of Observations Read        15
+                                         Number of Observations Used        15
+
+                                                   The GLM Procedure
+                                             Dependent Variable: Confidence                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   6     337.7800000   56.2966667     15.10    0.0006
+                       Error                   8      29.8240000    3.7280000                    
+                       Corrected Total        14     367.6040000                                 
+
+                                     R-Square  Coeff Var  Root MSE  Confidence Mean
+                                     --------  ---------  --------  ---------------
+                                     0.918869   19.15479  1.930803         10.08000
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Method            2  185.5360000   92.7680000     24.88    0.0004
+                           Executive         4  152.2440000   38.0610000     10.21    0.0031
+
+
+                                                  2-Way ANOVA For Test
+
+                                                   The GLM Procedure
+                                                Class Level Information          
+
+                                      Class        Levels  Values                
+                                      ---------  --------  ----------------------
+                                      Executive         5  1 2 3 4 5             
+                                      Method            3  Comparis Utility Worry
+
+                                         Number of Observations Read        15
+                                         Number of Observations Used        15
+
+                                                   The GLM Procedure
+                                             Dependent Variable: Confidence                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   6     337.7800000   56.2966667     15.10    0.0006
+                       Error                   8      29.8240000    3.7280000                    
+                       Corrected Total        14     367.6040000                                 
+
+                                     R-Square  Coeff Var  Root MSE  Confidence Mean
+                                     --------  ---------  --------  ---------------
+                                     0.918869   19.15479  1.930803         10.08000
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Executive         4  152.2440000   38.0610000     10.21    0.0031
+                           Method            2  185.5360000   92.7680000     24.88    0.0004
+
+                                                   Contrast Results                                                  
+
+  Contrast                                                           DF  Contrast SS  Mean Square   F Value    Pr > F
+  -----------------------------------------------------------  --------  -----------  -----------  --------  --------
+  Equality of confidence ratings among 1st and 3rd methods            1   65.5360000   65.5360000     17.58    0.0030
+  Equality of confidence ratings among 1st and 2nd methods            1  183.1840000  183.1840000     49.14    0.0001
+  Equality of confidence ratings among 2nd and 3rd methods            1   29.5840000   29.5840000      7.94    0.0226
+  Equality of confidence ratings among 1st and 2nd executives         1   12.0416667   12.0416667      3.23    0.1100
+  Equality of confidence ratings among 1st and 3rd executives         1   51.0416667   51.0416667     13.69    0.0060
+  Equality of confidence ratings among 1st and 4th executives         1   82.8816667   82.8816667     22.23    0.0015
+  Equality of confidence ratings among 1st and 5th executives         1  116.1600000  116.1600000     31.16    0.0005
+  Equality of confidence ratings among 2nd and 3rd executives         1   13.5000000   13.5000000      3.62    0.0935
+  Equality of confidence ratings among 2nd and 4th executives         1   31.7400000   31.7400000      8.51    0.0194
+  Equality of confidence ratings among 2nd and 5th executives         1   53.4016667   53.4016667     14.32    0.0054
+  Equality of confidence ratings among 3rd and 4th executives         1    3.8400000    3.8400000      1.03    0.3399
+  Equality of confidence ratings among 3rd and 5th executives         1   13.2016667   13.2016667      3.54    0.0966
+  Equality of confidence ratings among 4th and 5th executives         1    2.8016667    2.8016667      0.75    0.4112
+

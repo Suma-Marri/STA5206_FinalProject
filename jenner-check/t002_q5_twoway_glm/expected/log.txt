@@ -1,0 +1,63 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Question 5 Two-way Anova method*/
+4          title "Question 5";
+5           data AA;
+6           input Executive Method $ Confidence;
+7           datalines;
+24         ;
+25         run;
+NOTE: DATA WORK.AA
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.AA has 15 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26
+27         options nodate nonumber;
+28         proc print; run;
+NOTE: PROC PRINT data=WORK.AA
+
+
+NOTE: There were 15 observations read from the data set WORK.AA.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29         *ANOVA model without detergent and temperature interaction;
+30
+31         proc glm data=aa;
+32          class Executive Method;
+33          model Confidence=Method Executive / ss1;
+34         run;
+35         Proc GLM data =AA;
+NOTE: PROC GLM data=WORK.AA
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+36         Class Executive Method;
+37         Model Confidence=Executive Method / ss1;
+38         CONTRAST 'Equality of confidence ratings among 1st and 3rd methods' Method 1 0 -1;
+39         CONTRAST 'Equality of confidence ratings among 1st and 2nd methods' Method 1 -1 0;
+40         CONTRAST 'Equality of confidence ratings among 2nd and 3rd methods' Method 0 1 -1;
+41         CONTRAST 'Equality of confidence ratings among 1st and 2nd executives' Executive 1 -1 0 0 0;
+42         CONTRAST 'Equality of confidence ratings among 1st and 3rd executives' Executive 1 0 -1 0 0;
+43         CONTRAST 'Equality of confidence ratings among 1st and 4th executives' Executive 1 0 0 -1 0;
+44         CONTRAST 'Equality of confidence ratings among 1st and 5th executives' Executive 1 0 0 0 -1;
+45         CONTRAST 'Equality of confidence ratings among 2nd and 3rd executives' Executive 0 1 -1 0 0;
+46         CONTRAST 'Equality of confidence ratings among 2nd and 4th executives' Executive 0 1 0 -1 0;
+47         CONTRAST 'Equality of confidence ratings among 2nd and 5th executives' Executive 0 1 0 0 -1;
+48         CONTRAST 'Equality of confidence ratings among 3rd and 4th executives' Executive 0 0 1 -1 0;
+49         CONTRAST 'Equality of confidence ratings among 3rd and 5th executives' Executive 0 0 1 0 -1;
+50         CONTRAST 'Equality of confidence ratings among 4th and 5th executives' Executive 0 0 0 1 -1;
+51         title '2-Way ANOVA For Test';
+52         run;
+NOTE: PROC GLM data=WORK.AA
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: ODS plot written: ./ods_output/glm_intplot.svg
+NOTE: ODS plot written: ./ods_output/glm_intplot1.svg

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T17:20:54.842989Z",
+  "_captured_run_id": "r_83a5ddfc730e42f79f840bd65c7fa062",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (16 lines)",
+    "NOTE: The data set WORK.AA has 15 observations and 3 variables.",
+    "NOTE: There were 15 observations read from the data set WORK.AA."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
